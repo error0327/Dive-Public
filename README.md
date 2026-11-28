@@ -4,4 +4,6 @@ Dive is an Android marine forecast and dive log for Israel’s Mediterranean coa
 
 [Privacy policy](PrivacyPolicy.md)
 
+[Widget forecast API](WidgetForecastAPI.md)
+
 Support: error0327@gmail.com
